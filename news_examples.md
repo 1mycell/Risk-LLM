@@ -1,27 +1,4 @@
-### News 1: So Far, Economy Hasn't Slipped on Oil Prices
-
-**Date:** 2012/03/19   
-**Title:** So Far, Economy Hasn't Slipped on Oil Prices   
-**Content:** Rising oil prices haven't stalled the U.S. economic recovery. But that doesn't mean they won't in the months ahead.High oil prices can ripple through an economy, sapping consumer confidence, eating into spending, driving up prices and ultimately slowing hiring and investment. The good news is that hasn't happened yet. "Consumers have yet to get really rattled," said Ellen Zentner, an economist at Nomura Securities International.On Friday, a Thomson-Reuters University of Michigan report noted a slight decline in consumer sentiment from its previous reading, but the index remains above levels recorded at the end of last year when prices began to rise.Of the 50 economists who responded to the Wall Street Journal's monthly forecasting survey, 37—just shy of three quarters—said oil prices haven't yet had a significant impact on growth. But when it comes to the future, there's much less consensus. Asked what price would have a meaningful impact, economists gave answers ranging from $115 per barrel, only modestly above their current level, to $250 per barrel, a price that implies a near-catastrophic supply disruption.Economists say oil's impact on the economy will hinge on four questions:1. How high do prices go? Pundits often talk as if gas prices can only go up. In the immediate term, they may be right. Crude-oil prices take weeks to filter through to consumers, so recent oil-price gains aren't yet being fully felt at the pump. Gasoline prices also tend to rise through the spring, peaking around May.But beyond that, the path is less clear. Crude-oil prices have steadied in recent days, although no one knows how long the pause will last. Futures markets expect prices at the pump to peak at a bit over $4 per gallon this spring, around the level they hit in 2008.All of this matters because research has shown that consumers respond much more when prices hit new records than when they merely return to recent highs. A recent Gallup poll found that most Americans wouldn't cut back their spending or make other major changes until prices hit $5 a gallon, although other polls have found lower thresholds."Everybody understood that $4 gasoline is something that you might have to live with," said James Hamilton, a University of California, San Diego, economist who has studied the economic impact of oil prices. "When it's a higher price than anybody remembers paying, that gets their attention."2. How fast do prices rise? Prices get the headlines, but many experts argue that what matters more is how quickly they're rising. A long, gradual run-up gives both consumers and businesses more time to adjust.Rapid price spikes are much harder to handle. When prices skyrocketed in 2008, consumers had to slash spending, light rail systems were overwhelmed and auto makers were stuck with thousands of inefficient and suddenly unpopular SUVs."If we hit $5 two years from now and there's a gradual rise up to then, that's not going to be a big problem," said Dean Maki, chief U.S. economist for Barclays Capital. "If we hit $5 tomorrow, that's going to be a problem."One reason consumers seem to be taking the most recent rise in prices in stride, Mr. Maki argues, is that the jump hasn't actually been all that dramatic. In 2008, gasoline prices leapt 50% in nine months. Last year's spike was nearly as big. This time, prices are up just 19% since their most recent low, in December—to $3.83 a gallon, on average, according to the U.S. Energy Information Administration. Prices at the pump would have to hit around $4.80 in the next few months to mirror the earlier increases.3. Why are prices going up? Oil prices can go up because of either rising demand or falling supply. The two have different economic implications.In general, a demand-driven run-up in prices doesn't worry economists nearly as much as a supply-driven one. That's because rising demand generally indicates a growing economy. If prices get high enough to slow growth, then demand will slow too, bringing prices back down again.A supply disruption has more significant consequences because it can drive up oil prices even in a weak economy. That's what happened last year: War in Libya and turmoil elsewhere in the Middle East sent prices soaring at a time when the U.S. economy was too weak to withstand the shock.Conventional wisdom has held that this year's price increase is at least partly supply-driven, this time related to tensions with Iran, although some economists have argued rising demand is also playing a role. Any escalation in tensions could drive prices higher in coming months. "There's certainly a fear that it could worsen," said David Greenlaw, chief U.S. economist for Morgan Stanley.4. How strong is the rest of the economy? Last year, oil prices tested the strength of the U.S. economy, and the economy failed the test. Are we better prepared this year?Some economists argue the answer is yes. The job market is healthier than at any point since the recession began. Households have had another year to pay down debts and get their balance sheets in order. The real-estate market is showing cautious signs of improvement.If the economy is on firmer footing, it would take a bigger shock to knock it off balance."Only a major oil supply disruption could cause a U.S. and global recession," said Stuart Hoffman of PNC Financial Services Group.The fact that oil prices haven't yet derailed the recovery suggests a level of stability that has been absent for much of the past two years. But don't count on it holding up so well if prices take another sharp upward turn.Write to Ben Casselman at [ben.casselman@wsj.com](mailto:ben.casselman@wsj.com) and Phil Izzo at [philip.izzo@wsj.com](mailto:philip.izzo@wsj.com) \
-
-**Risk Scores and Reasons:**
-
-
-| Risk Type         | Future Increase Implied | Risk Score | Risk Reason                                                                                                                                              |
-| ----------------- | ----------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Inflation Risk    | Yes                     | 0.8        | Higher oil prices directly increase transportation and production costs, which can pass through to broader price levels, fueling inflationary pressures. |
-| Unemployment Risk | Yes                     | 0.5        | Sustained high oil prices may reduce business profitability, slowing hiring and potentially leading to job cuts in energy-sensitive industries.          |
-
-
-**Topics and Keywords:**
-
-
-| Topic            | Keywords                                                                                                                                                      |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Oil Price Impact | oil prices, inflation, consumer spending, economic growth, unemployment, supply disruption, demand-driven, gasoline prices, macroeconomic risks, U.S. economy |
-
-
-### News 2: White House Debt-Ceiling Meeting Fails to Yield Breakthrough as Deadline Nears
+### News 1: White House Debt-Ceiling Meeting Fails to Yield Breakthrough as Deadline Nears
 
 **Date:** 2023/05/09   
 **Title:** White House Debt-Ceiling Meeting Fails to Yield Breakthrough as Deadline Nears   
@@ -44,7 +21,7 @@
 | Debt-ceiling negotiations | debt ceiling, default risk, government spending, fiscal policy, Treasury yields, economic recession, Biden, McCarthy, negotiations, U.S. economy |
 
 
-### News 3: Canada Police Face Growing Crowd in Effort to Clear Crucial Bridge to U.S.
+### News 2: Canada Police Face Growing Crowd in Effort to Clear Crucial Bridge to U.S.
 
 **Date:** 2022/02/12   
 **Title:** White House Debt-Ceiling Meeting Fails to Yield Breakthrough as Deadline Nears   
@@ -67,7 +44,7 @@
 | Trade Disruption | Ambassador Bridge, U.S.-Canada trade, supply chain, auto manufacturing, protest, blockade, inflation, unemployment, cross-border trade, economic impact |
 
 
-### News 4: ‘An American Failure’: New Surge in Coronavirus Cases Strains U.S. Testing Capacity
+### News 3: ‘An American Failure’: New Surge in Coronavirus Cases Strains U.S. Testing Capacity
 
 **Date:** 2020/07/12   
 **Title:** ‘An American Failure’: New Surge in Coronavirus Cases Strains U.S. Testing Capacity   
@@ -90,7 +67,7 @@
 | Testing capacity strain | coronavirus, testing, supply shortages, pandemic, economic disruption, unemployment, inflation, healthcare, contact tracing, delays |
 
 
-### News 5: Western Economies Are Creaking Under High Oil and Gas Prices, With No Relief in Sight
+### News 4: Western Economies Are Creaking Under High Oil and Gas Prices, With No Relief in Sight
 
 **Date:** 2022/05/10   
 **Title:** Western Economies Are Creaking Under High Oil and Gas Prices, With No Relief in Sight   
