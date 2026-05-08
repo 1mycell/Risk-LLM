@@ -90,3 +90,23 @@
 | Energy Price Impact | energy prices, inflation, GDP, unemployment, oil, gas, consumer spending, production costs, sanctions, recession |
 
 
+
+### News 5: Angelina Jolie Sells Winston Churchill Painting for $11.6 Million
+
+**Date:** 2021/03/01  
+**Title:** Angelina Jolie Sells Winston Churchill Painting for $11.6 Million  
+**Content:** Angelina Jolie auctioned a Winston Churchill painting through Christie’s for $11.6 million, far above its estimate and a record for Churchill’s artwork. The article focuses on the painting’s provenance, its connection to Churchill, Roosevelt, Marrakesh, and the art-market sale process. It does not describe broad consumer-price pressure, labor-market weakness, fiscal-policy stress, supply-chain disruption, or other macroeconomic transmission channels.
+
+**Risk Scores and Reasons:**
+
+| Risk Type | Future Increase Implied | Risk Score | Risk Reason |
+| --- | --- | --- | --- |
+| Inflation Risk | No | 0.0 | The event is a one-off high-end art auction; it does not imply broad-based price increases in goods, services, energy, housing, or production inputs. |
+| Unemployment Risk | No | 0.0 | The article contains no evidence of layoffs, hiring freezes, reduced labor demand, production cuts, or weakening business activity that would raise unemployment risk. |
+
+**Topics and Keywords:**
+
+| Topic | Keywords |
+| --- | --- |
+| Art Auction Sale | Angelina Jolie, Winston Churchill, painting, auction, Marrakesh, Roosevelt, Christie’s, art market, Koutoubia Mosque, modern British art |
+
